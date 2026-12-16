@@ -5,12 +5,6 @@ function About() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
                     {/* Left Content */}
                     <div className="order-2 lg:order-1 text-center lg:text-left space-y-6">
-                        {/* Status Badge */}
-                        <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 text-xs font-semibold tracking-wide shadow-sm">
-                            <span className="w-2 h-2 rounded-full bg-emerald-500 radar-dot" />
-                            <span>Available for new opportunities</span>
-                        </div>
-
                         <div>
                             <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight text-zinc-950 dark:text-white mb-3 lg:mb-4 leading-tight">
                                 Hi, I'm Tom!
@@ -24,46 +18,6 @@ function About() {
                             UNB Computer Science graduate with 24 months of professional experience.
                             I enjoy building full-stack applications, automating infrastructure, and applying machine learning to solve real problems.
                         </p>
-
-                        {/* Interactive Highlights / Metric Chips */}
-                        <div className="flex flex-wrap justify-center lg:justify-start gap-3 pt-1">
-                            <div className="px-3.5 py-2 rounded-xl bg-white/70 dark:bg-zinc-900/70 border border-zinc-200 dark:border-zinc-800 backdrop-blur-sm shadow-sm hover:border-indigo-500 dark:hover:border-indigo-400 hover:-translate-y-0.5 transition-all duration-200">
-                                <span className="block text-lg font-extrabold text-indigo-600 dark:text-indigo-400">24+</span>
-                                <span className="text-xs text-zinc-500 dark:text-zinc-400 font-medium">Months Experience</span>
-                            </div>
-                            <div className="px-3.5 py-2 rounded-xl bg-white/70 dark:bg-zinc-900/70 border border-zinc-200 dark:border-zinc-800 backdrop-blur-sm shadow-sm hover:border-indigo-500 dark:hover:border-indigo-400 hover:-translate-y-0.5 transition-all duration-200">
-                                <span className="block text-lg font-extrabold text-indigo-600 dark:text-indigo-400">4</span>
-                                <span className="text-xs text-zinc-500 dark:text-zinc-400 font-medium">Production Projects</span>
-                            </div>
-                            <div className="px-3.5 py-2 rounded-xl bg-white/70 dark:bg-zinc-900/70 border border-zinc-200 dark:border-zinc-800 backdrop-blur-sm shadow-sm hover:border-emerald-500 dark:hover:border-emerald-400 hover:-translate-y-0.5 transition-all duration-200 min-w-[140px]">
-                                <div className="flex items-center justify-between gap-1.5 mb-0.5">
-                                    <span className="block text-lg font-extrabold text-emerald-600 dark:text-emerald-400">100%</span>
-                                    <span className="text-[10px] font-mono font-bold px-1.5 py-0.2 rounded bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
-                                        CHARGED
-                                    </span>
-                                </div>
-                                <span className="text-xs text-zinc-500 dark:text-zinc-400 font-medium block">Automated Tests</span>
-                                {/* Animated fully charged status bar */}
-                                <div className="mt-2 w-full h-2 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden p-[1px] charged-bar-glow">
-                                    <div className="h-full w-full rounded-full charged-shimmer" />
-                                </div>
-                            </div>
-                            <a
-                                href="https://github.com/t0mtait/problem-solving"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="group px-3.5 py-2 rounded-xl bg-white/70 dark:bg-zinc-900/70 border border-zinc-200 dark:border-zinc-800 backdrop-blur-sm shadow-sm hover:border-indigo-500 dark:hover:border-indigo-400 hover:-translate-y-0.5 transition-all duration-200"
-                                title="View 100+ public LeetCode solutions on GitHub"
-                            >
-                                <div className="flex items-center justify-between gap-1.5">
-                                    <span className="block text-lg font-extrabold text-indigo-600 dark:text-indigo-400">100+</span>
-                                    <svg className="w-3.5 h-3.5 text-zinc-400 group-hover:text-indigo-500 group-hover:translate-x-0.5 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                                    </svg>
-                                </div>
-                                <span className="text-xs text-zinc-500 dark:text-zinc-400 font-medium">LeetCode Solutions</span>
-                            </a>
-                        </div>
 
                         {/* Social Links */}
                         <div className="flex justify-center lg:justify-start gap-4 flex-wrap pt-2 lg:pt-4">

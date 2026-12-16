@@ -51,7 +51,7 @@ function Projects() {
             technologies: ["Next.js", "React", "SQLite", "Tailwind CSS"],
             highlights: [
                 "Track possessions, usage cadences, and estimated item values",
-                "Weighted declutter scoring algorithm to recommend items to offload",
+                "Log sales and track proceeds from items sold or donated",
                 "Self-hosted architecture using Next.js and Node 22 built-in SQLite"
             ],
             githubUrl: "https://github.com/t0mtait/smpl",

@@ -9,7 +9,7 @@ function Skills() {
             label: "Languages",
             color: "bg-indigo-600 text-white border-indigo-500 dark:bg-indigo-500/15 dark:text-indigo-300 dark:border-indigo-500/40 dark:hover:bg-indigo-500/25 dark:hover:border-indigo-400 hover:shadow-[0_0_15px_-2px_rgba(99,102,241,0.5)]",
             dot: "bg-indigo-500 dark:bg-indigo-400",
-            items: ["JavaScript", "TypeScript", "Python", "Go", "Java", "C#", "SQL", "Bash"]
+            items: ["JavaScript", "Python", "Java", "C#", "SQL", "Bash"]
         },
         frontend: {
             id: "frontend",
@@ -23,14 +23,14 @@ function Skills() {
             label: "Backend",
             color: "bg-amber-500 text-white border-amber-400 dark:bg-amber-500/15 dark:text-amber-300 dark:border-amber-500/40 dark:hover:bg-amber-500/25 dark:hover:border-amber-400 hover:shadow-[0_0_15px_-2px_rgba(245,158,11,0.5)]",
             dot: "bg-amber-500 dark:bg-amber-400",
-            items: ["Node.js", "AI Agent Frameworks", "REST APIs", "PostgreSQL", "MongoDB"]
+            items: ["Node.js", "MCP Server Configuration", "Agentic Programming", "REST APIs", "PostgreSQL", "MongoDB"]
         },
         devops: {
             id: "devops",
             label: "DevOps & Cloud",
             color: "bg-rose-600 text-white border-rose-500 dark:bg-rose-500/15 dark:text-rose-300 dark:border-rose-500/40 dark:hover:bg-rose-500/25 dark:hover:border-rose-400 hover:shadow-[0_0_15px_-2px_rgba(244,63,94,0.5)]",
             dot: "bg-rose-500 dark:bg-rose-400",
-            items: ["AWS", "GCP", "Azure", "Azure DevOps", "Docker", "Kubernetes", "GitLab CI/CD", "GitHub Actions", "PromQL"]
+            items: ["AWS", "Terraform", "Docker", "Kubernetes", "GitLab CI/CD", "GitHub Actions", "Observability", "Telephony"]
         },
         tools: {
             id: "tools",
