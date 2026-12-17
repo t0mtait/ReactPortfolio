@@ -60,20 +60,6 @@
 	animation-delay: -12s;
 }
 
-.section-animate {
-	opacity: 0;
-	transform: translateY(18px);
-	animation: fadeInUp 600ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.section-delay-0 { animation-delay: 40ms; }
-.section-delay-1 { animation-delay: 110ms; }
-.section-delay-2 { animation-delay: 180ms; }
-.section-delay-3 { animation-delay: 250ms; }
-.section-delay-4 { animation-delay: 320ms; }
-.section-delay-5 { animation-delay: 390ms; }
-.section-delay-6 { animation-delay: 460ms; }
-
 /* Interactive Card Mouse-Aware Spotlight */
 .spotlight-card {
 	position: relative;
@@ -109,27 +95,6 @@
 	opacity: 1;
 }
 
-/* Gradient text shine */
-.shimmer-text {
-	background: linear-gradient(
-		90deg,
-		currentColor 0%,
-		rgba(99, 102, 241, 1) 50%,
-		currentColor 100%
-	);
-	background-size: 200% auto;
-	color: transparent;
-	-webkit-background-clip: text;
-	background-clip: text;
-	animation: textShimmer 6s linear infinite;
-}
-
-@keyframes textShimmer {
-	to {
-		background-position: 200% center;
-	}
-}
-
 /* Floating sparkles */
 @keyframes floatingSpark {
 	0% {
@@ -146,26 +111,6 @@
 	}
 }
 
-/* Radar pulse animation for available status dot */
-@keyframes radarPing {
-	0% {
-		transform: scale(0.95);
-		box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
-	}
-	70% {
-		transform: scale(1);
-		box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
-	}
-	100% {
-		transform: scale(0.95);
-		box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
-	}
-}
-
-.radar-dot {
-	animation: radarPing 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
-}
-
 @keyframes orbDrift {
 	0%, 100% {
 		transform: translate3d(0, 0, 0) scale(1);
@@ -178,67 +123,6 @@
 	}
 	75% {
 		transform: translate3d(18px, 14px, 0) scale(1.04);
-	}
-}
-
-@keyframes fadeInUp {
-	to {
-		opacity: 1;
-		transform: translateY(0);
-	}
-}
-
-/* 100% Automated Tests Charged Bar Glow */
-@keyframes chargedGlow {
-	0%, 100% {
-		filter: drop-shadow(0 0 4px rgba(16, 185, 129, 0.7)) drop-shadow(0 0 10px rgba(99, 102, 241, 0.4));
-	}
-	50% {
-		filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.9)) drop-shadow(0 0 16px rgba(56, 189, 248, 0.6));
-	}
-}
-
-.charged-bar-glow {
-	animation: chargedGlow 2.5s ease-in-out infinite;
-}
-
-@keyframes chargedShimmer {
-	0% {
-		background-position: -200% 0;
-	}
-	100% {
-		background-position: 200% 0;
-	}
-}
-
-.charged-shimmer {
-	background: linear-gradient(
-		90deg,
-		#10b981 0%,
-		#34d399 25%,
-		#6ee7b7 50%,
-		#38bdf8 75%,
-		#10b981 100%
-	);
-	background-size: 200% 100%;
-	animation: chargedShimmer 3s linear infinite;
-}
-
-/* Email sent over network animation */
-@keyframes networkPacketMove {
-	0% {
-		offset-distance: 0%;
-		opacity: 0;
-	}
-	20% {
-		opacity: 1;
-	}
-	80% {
-		opacity: 1;
-	}
-	100% {
-		offset-distance: 100%;
-		opacity: 0;
 	}
 }
 
@@ -271,7 +155,8 @@
 	}
 }
 
-.animate-email-fly {
+.group:hover .animate-email-fly,
+.group:focus-within .animate-email-fly {
 	animation: emailFly 3.5s ease-in-out infinite;
 }
 
@@ -315,6 +200,10 @@
 .animate-wave {
 	transform-origin: 70% 70%;
 	display: inline-block;
+}
+
+.group:hover .animate-wave,
+.group:focus-within .animate-wave {
 	animation: waveGreeting 2.5s ease-in-out infinite;
 }
 
@@ -328,39 +217,26 @@
 	}
 }
 
-.animate-code-cursor {
+.group:hover .animate-code-cursor,
+.group:focus-within .animate-code-cursor {
 	animation: blinkCursor 0.9s infinite;
-}
-
-@keyframes typingBar {
-	0%, 100% {
-		width: 35%;
-	}
-	50% {
-		width: 90%;
-	}
-}
-
-.animate-code-typing {
-	animation: typingBar 3s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
 	.animated-orb,
-	.section-animate,
 	.floating-spark,
-	.radar-dot,
-	.shimmer-text,
-	.charged-bar-glow,
-	.charged-shimmer,
 	.animate-email-fly,
 	.animate-wave,
 	.animate-code-cursor,
-	.animate-code-typing {
+	.packet-node-1,
+	.packet-node-2,
+	.packet-node-3,
+	.group:hover .animate-email-fly,
+	.group:hover .animate-wave,
+	.group:hover .animate-code-cursor,
+	.group:focus-within .animate-email-fly,
+	.group:focus-within .animate-wave,
+	.group:focus-within .animate-code-cursor {
 		animation: none !important;
-	}
-	.section-animate {
-		opacity: 1;
-		transform: none;
 	}
 }
